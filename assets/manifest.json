@@ -1,0 +1,847 @@
+{
+  "name": "ib-sugar-pixel-icons",
+  "display_name": "Sugar Pixel Icons",
+  "version": "1.2.0",
+  "canvas": "28x28",
+  "total_icons": 100,
+  "categories": [
+    {
+      "id": "food-bakery",
+      "name": "Food & Sweet Bakery",
+      "count": 20,
+      "icons": [
+        "honey-pancake",
+        "matcha-teapot",
+        "butter-croissant",
+        "cream-macaron",
+        "fruit-popsicle",
+        "berry-jam-jar",
+        "waffle-sandwich",
+        "peach-toast",
+        "bento-box",
+        "whisk-bowl",
+        "cheese-burger",
+        "ramen-bowl",
+        "sushi-roll",
+        "berry-cupcake",
+        "honey-jar",
+        "pizza-slice",
+        "melon-wedge",
+        "fried-shrimp",
+        "cozy-soup-pot",
+        "cookie-jar"
+      ]
+    },
+    {
+      "id": "cute-animals",
+      "name": "Cute Animals",
+      "count": 20,
+      "icons": [
+        "sleepy-shiba",
+        "bubble-ducky",
+        "happy-frog",
+        "baby-penguin",
+        "strawberry-snail",
+        "floppy-bunny",
+        "honey-bee",
+        "plump-corgi",
+        "mint-whale",
+        "peach-fox",
+        "taro-octopus",
+        "sleepy-koala",
+        "ladybug-charm",
+        "baby-chick",
+        "pastel-turtle",
+        "happy-hamster",
+        "sky-butterfly",
+        "pastel-piggy",
+        "peach-goldfish",
+        "panda-head"
+      ]
+    },
+    {
+      "id": "plants-nature",
+      "name": "Plants & Pocket Nature",
+      "count": 20,
+      "icons": [
+        "ribbon-bouquet",
+        "potted-succulent",
+        "cozy-mushroom",
+        "lucky-clover",
+        "acorn-charm",
+        "potted-cactus",
+        "sunflower-pot",
+        "maple-leaf",
+        "lavender-sprig",
+        "bonsai-tree",
+        "watering-can",
+        "pinecone-mini",
+        "bamboo-shoot",
+        "peach-fruit",
+        "monstera-leaf",
+        "terrarium-jar",
+        "sprout-pot",
+        "sakura-blossom",
+        "lotus-bud",
+        "pine-tree"
+      ]
+    },
+    {
+      "id": "toys-collectibles",
+      "name": "Toys & Playful Collectibles",
+      "count": 20,
+      "icons": [
+        "pixel-handheld",
+        "mini-skateboard",
+        "magic-potion",
+        "toy-car",
+        "toy-rocket",
+        "plush-dino",
+        "wooden-blocks",
+        "claw-capsule",
+        "toy-train",
+        "rubber-ball",
+        "pastel-yoyo",
+        "toy-drum",
+        "paper-windmill",
+        "plush-teddy",
+        "snow-globe",
+        "gift-box",
+        "game-controller",
+        "toy-robot",
+        "toy-airplane",
+        "mini-ukulele"
+      ]
+    },
+    {
+      "id": "desk-travel",
+      "name": "Cozy Desk, Travel & Keepsakes",
+      "count": 20,
+      "icons": [
+        "instant-camera",
+        "retro-radio",
+        "plush-backpack",
+        "cozy-lantern",
+        "sparkle-paintbrush",
+        "vintage-key",
+        "cassette-tape",
+        "fountain-pen",
+        "desk-lamp",
+        "sticker-notebook",
+        "vinyl-turntable",
+        "craft-scissors",
+        "pocket-compass",
+        "vintage-suitcase",
+        "roller-skate",
+        "paper-plane",
+        "candy-sailboat",
+        "camp-thermos",
+        "crystal-hourglass",
+        "wax-seal-scroll"
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "slug": "honey-pancake",
+      "name": "honey-pancake",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/honey-pancake.svg"
+    },
+    {
+      "slug": "matcha-teapot",
+      "name": "matcha-teapot",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/matcha-teapot.svg"
+    },
+    {
+      "slug": "butter-croissant",
+      "name": "butter-croissant",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/butter-croissant.svg"
+    },
+    {
+      "slug": "cream-macaron",
+      "name": "cream-macaron",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/cream-macaron.svg"
+    },
+    {
+      "slug": "fruit-popsicle",
+      "name": "fruit-popsicle",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/fruit-popsicle.svg"
+    },
+    {
+      "slug": "berry-jam-jar",
+      "name": "berry-jam-jar",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/berry-jam-jar.svg"
+    },
+    {
+      "slug": "waffle-sandwich",
+      "name": "waffle-sandwich",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/waffle-sandwich.svg"
+    },
+    {
+      "slug": "peach-toast",
+      "name": "peach-toast",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/peach-toast.svg"
+    },
+    {
+      "slug": "bento-box",
+      "name": "bento-box",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/bento-box.svg"
+    },
+    {
+      "slug": "whisk-bowl",
+      "name": "whisk-bowl",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/whisk-bowl.svg"
+    },
+    {
+      "slug": "cheese-burger",
+      "name": "cheese-burger",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/cheese-burger.svg"
+    },
+    {
+      "slug": "ramen-bowl",
+      "name": "ramen-bowl",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/ramen-bowl.svg"
+    },
+    {
+      "slug": "sushi-roll",
+      "name": "sushi-roll",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/sushi-roll.svg"
+    },
+    {
+      "slug": "berry-cupcake",
+      "name": "berry-cupcake",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/berry-cupcake.svg"
+    },
+    {
+      "slug": "honey-jar",
+      "name": "honey-jar",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/honey-jar.svg"
+    },
+    {
+      "slug": "pizza-slice",
+      "name": "pizza-slice",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/pizza-slice.svg"
+    },
+    {
+      "slug": "melon-wedge",
+      "name": "melon-wedge",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/melon-wedge.svg"
+    },
+    {
+      "slug": "fried-shrimp",
+      "name": "fried-shrimp",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/fried-shrimp.svg"
+    },
+    {
+      "slug": "cozy-soup-pot",
+      "name": "cozy-soup-pot",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/cozy-soup-pot.svg"
+    },
+    {
+      "slug": "cookie-jar",
+      "name": "cookie-jar",
+      "category": "Food & Sweet Bakery",
+      "category_name": "Food & Sweet Bakery",
+      "file": "assets/icons/cookie-jar.svg"
+    },
+    {
+      "slug": "sleepy-shiba",
+      "name": "sleepy-shiba",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/sleepy-shiba.svg"
+    },
+    {
+      "slug": "bubble-ducky",
+      "name": "bubble-ducky",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/bubble-ducky.svg"
+    },
+    {
+      "slug": "happy-frog",
+      "name": "happy-frog",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/happy-frog.svg"
+    },
+    {
+      "slug": "baby-penguin",
+      "name": "baby-penguin",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/baby-penguin.svg"
+    },
+    {
+      "slug": "strawberry-snail",
+      "name": "strawberry-snail",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/strawberry-snail.svg"
+    },
+    {
+      "slug": "floppy-bunny",
+      "name": "floppy-bunny",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/floppy-bunny.svg"
+    },
+    {
+      "slug": "honey-bee",
+      "name": "honey-bee",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/honey-bee.svg"
+    },
+    {
+      "slug": "plump-corgi",
+      "name": "plump-corgi",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/plump-corgi.svg"
+    },
+    {
+      "slug": "mint-whale",
+      "name": "mint-whale",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/mint-whale.svg"
+    },
+    {
+      "slug": "peach-fox",
+      "name": "peach-fox",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/peach-fox.svg"
+    },
+    {
+      "slug": "taro-octopus",
+      "name": "taro-octopus",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/taro-octopus.svg"
+    },
+    {
+      "slug": "sleepy-koala",
+      "name": "sleepy-koala",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/sleepy-koala.svg"
+    },
+    {
+      "slug": "ladybug-charm",
+      "name": "ladybug-charm",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/ladybug-charm.svg"
+    },
+    {
+      "slug": "baby-chick",
+      "name": "baby-chick",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/baby-chick.svg"
+    },
+    {
+      "slug": "pastel-turtle",
+      "name": "pastel-turtle",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/pastel-turtle.svg"
+    },
+    {
+      "slug": "happy-hamster",
+      "name": "happy-hamster",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/happy-hamster.svg"
+    },
+    {
+      "slug": "sky-butterfly",
+      "name": "sky-butterfly",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/sky-butterfly.svg"
+    },
+    {
+      "slug": "pastel-piggy",
+      "name": "pastel-piggy",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/pastel-piggy.svg"
+    },
+    {
+      "slug": "peach-goldfish",
+      "name": "peach-goldfish",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/peach-goldfish.svg"
+    },
+    {
+      "slug": "panda-head",
+      "name": "panda-head",
+      "category": "Cute Animals",
+      "category_name": "Cute Animals",
+      "file": "assets/icons/panda-head.svg"
+    },
+    {
+      "slug": "ribbon-bouquet",
+      "name": "ribbon-bouquet",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/ribbon-bouquet.svg"
+    },
+    {
+      "slug": "potted-succulent",
+      "name": "potted-succulent",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/potted-succulent.svg"
+    },
+    {
+      "slug": "cozy-mushroom",
+      "name": "cozy-mushroom",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/cozy-mushroom.svg"
+    },
+    {
+      "slug": "lucky-clover",
+      "name": "lucky-clover",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/lucky-clover.svg"
+    },
+    {
+      "slug": "acorn-charm",
+      "name": "acorn-charm",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/acorn-charm.svg"
+    },
+    {
+      "slug": "potted-cactus",
+      "name": "potted-cactus",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/potted-cactus.svg"
+    },
+    {
+      "slug": "sunflower-pot",
+      "name": "sunflower-pot",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/sunflower-pot.svg"
+    },
+    {
+      "slug": "maple-leaf",
+      "name": "maple-leaf",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/maple-leaf.svg"
+    },
+    {
+      "slug": "lavender-sprig",
+      "name": "lavender-sprig",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/lavender-sprig.svg"
+    },
+    {
+      "slug": "bonsai-tree",
+      "name": "bonsai-tree",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/bonsai-tree.svg"
+    },
+    {
+      "slug": "watering-can",
+      "name": "watering-can",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/watering-can.svg"
+    },
+    {
+      "slug": "pinecone-mini",
+      "name": "pinecone-mini",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/pinecone-mini.svg"
+    },
+    {
+      "slug": "bamboo-shoot",
+      "name": "bamboo-shoot",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/bamboo-shoot.svg"
+    },
+    {
+      "slug": "peach-fruit",
+      "name": "peach-fruit",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/peach-fruit.svg"
+    },
+    {
+      "slug": "monstera-leaf",
+      "name": "monstera-leaf",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/monstera-leaf.svg"
+    },
+    {
+      "slug": "terrarium-jar",
+      "name": "terrarium-jar",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/terrarium-jar.svg"
+    },
+    {
+      "slug": "sprout-pot",
+      "name": "sprout-pot",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/sprout-pot.svg"
+    },
+    {
+      "slug": "sakura-blossom",
+      "name": "sakura-blossom",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/sakura-blossom.svg"
+    },
+    {
+      "slug": "lotus-bud",
+      "name": "lotus-bud",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/lotus-bud.svg"
+    },
+    {
+      "slug": "pine-tree",
+      "name": "pine-tree",
+      "category": "Plants & Pocket Nature",
+      "category_name": "Plants & Pocket Nature",
+      "file": "assets/icons/pine-tree.svg"
+    },
+    {
+      "slug": "pixel-handheld",
+      "name": "pixel-handheld",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/pixel-handheld.svg"
+    },
+    {
+      "slug": "mini-skateboard",
+      "name": "mini-skateboard",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/mini-skateboard.svg"
+    },
+    {
+      "slug": "magic-potion",
+      "name": "magic-potion",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/magic-potion.svg"
+    },
+    {
+      "slug": "toy-car",
+      "name": "toy-car",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/toy-car.svg"
+    },
+    {
+      "slug": "toy-rocket",
+      "name": "toy-rocket",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/toy-rocket.svg"
+    },
+    {
+      "slug": "plush-dino",
+      "name": "plush-dino",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/plush-dino.svg"
+    },
+    {
+      "slug": "wooden-blocks",
+      "name": "wooden-blocks",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/wooden-blocks.svg"
+    },
+    {
+      "slug": "claw-capsule",
+      "name": "claw-capsule",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/claw-capsule.svg"
+    },
+    {
+      "slug": "toy-train",
+      "name": "toy-train",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/toy-train.svg"
+    },
+    {
+      "slug": "rubber-ball",
+      "name": "rubber-ball",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/rubber-ball.svg"
+    },
+    {
+      "slug": "pastel-yoyo",
+      "name": "pastel-yoyo",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/pastel-yoyo.svg"
+    },
+    {
+      "slug": "toy-drum",
+      "name": "toy-drum",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/toy-drum.svg"
+    },
+    {
+      "slug": "paper-windmill",
+      "name": "paper-windmill",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/paper-windmill.svg"
+    },
+    {
+      "slug": "plush-teddy",
+      "name": "plush-teddy",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/plush-teddy.svg"
+    },
+    {
+      "slug": "snow-globe",
+      "name": "snow-globe",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/snow-globe.svg"
+    },
+    {
+      "slug": "gift-box",
+      "name": "gift-box",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/gift-box.svg"
+    },
+    {
+      "slug": "game-controller",
+      "name": "game-controller",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/game-controller.svg"
+    },
+    {
+      "slug": "toy-robot",
+      "name": "toy-robot",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/toy-robot.svg"
+    },
+    {
+      "slug": "toy-airplane",
+      "name": "toy-airplane",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/toy-airplane.svg"
+    },
+    {
+      "slug": "mini-ukulele",
+      "name": "mini-ukulele",
+      "category": "Toys & Playful Collectibles",
+      "category_name": "Toys & Playful Collectibles",
+      "file": "assets/icons/mini-ukulele.svg"
+    },
+    {
+      "slug": "instant-camera",
+      "name": "instant-camera",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/instant-camera.svg"
+    },
+    {
+      "slug": "retro-radio",
+      "name": "retro-radio",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/retro-radio.svg"
+    },
+    {
+      "slug": "plush-backpack",
+      "name": "plush-backpack",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/plush-backpack.svg"
+    },
+    {
+      "slug": "cozy-lantern",
+      "name": "cozy-lantern",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/cozy-lantern.svg"
+    },
+    {
+      "slug": "sparkle-paintbrush",
+      "name": "sparkle-paintbrush",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/sparkle-paintbrush.svg"
+    },
+    {
+      "slug": "vintage-key",
+      "name": "vintage-key",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/vintage-key.svg"
+    },
+    {
+      "slug": "cassette-tape",
+      "name": "cassette-tape",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/cassette-tape.svg"
+    },
+    {
+      "slug": "fountain-pen",
+      "name": "fountain-pen",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/fountain-pen.svg"
+    },
+    {
+      "slug": "desk-lamp",
+      "name": "desk-lamp",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/desk-lamp.svg"
+    },
+    {
+      "slug": "sticker-notebook",
+      "name": "sticker-notebook",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/sticker-notebook.svg"
+    },
+    {
+      "slug": "vinyl-turntable",
+      "name": "vinyl-turntable",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/vinyl-turntable.svg"
+    },
+    {
+      "slug": "craft-scissors",
+      "name": "craft-scissors",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/craft-scissors.svg"
+    },
+    {
+      "slug": "pocket-compass",
+      "name": "pocket-compass",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/pocket-compass.svg"
+    },
+    {
+      "slug": "vintage-suitcase",
+      "name": "vintage-suitcase",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/vintage-suitcase.svg"
+    },
+    {
+      "slug": "roller-skate",
+      "name": "roller-skate",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/roller-skate.svg"
+    },
+    {
+      "slug": "paper-plane",
+      "name": "paper-plane",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/paper-plane.svg"
+    },
+    {
+      "slug": "candy-sailboat",
+      "name": "candy-sailboat",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/candy-sailboat.svg"
+    },
+    {
+      "slug": "camp-thermos",
+      "name": "camp-thermos",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/camp-thermos.svg"
+    },
+    {
+      "slug": "crystal-hourglass",
+      "name": "crystal-hourglass",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/crystal-hourglass.svg"
+    },
+    {
+      "slug": "wax-seal-scroll",
+      "name": "wax-seal-scroll",
+      "category": "Cozy Desk, Travel & Keepsakes",
+      "category_name": "Cozy Desk, Travel & Keepsakes",
+      "file": "assets/icons/wax-seal-scroll.svg"
+    }
+  ],
+  "variant_mode": "fixed"
+}

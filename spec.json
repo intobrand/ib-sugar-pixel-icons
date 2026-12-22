@@ -1,0 +1,70 @@
+{
+  "id": "ib-sugar-pixel-icons",
+  "displayName": "Sugar Pixel Icons",
+  "version": "1.2.0",
+  "canvas": {
+    "width": 28,
+    "height": 28,
+    "viewBox": "0 0 28 28",
+    "safeInset": 2,
+    "shapeRendering": "crispEdges"
+  },
+  "auditMode": "expressive",
+  "postureMix": {
+    "symmetricFront": 0.45,
+    "diagonalDynamic": 0.35,
+    "organicProfile": 0.2
+  },
+  "palette": {
+    "outline": "#4A233A",
+    "innerSeam": "#8A4365",
+    "creamHighlight": "#FFF9F2",
+    "creamShadow": "#F0D9E7",
+    "families": {
+      "strawberry": {
+        "light": "#FFA6C5",
+        "base": "#FF669B",
+        "deep": "#D93B77"
+      },
+      "peach": {
+        "light": "#FFC68E",
+        "base": "#FF9654",
+        "deep": "#D9632B"
+      },
+      "lemon": {
+        "light": "#FFF08F",
+        "base": "#FFD147",
+        "deep": "#E69B22"
+      },
+      "mint": {
+        "light": "#9BF2D1",
+        "base": "#52D4A6",
+        "deep": "#29A17A"
+      },
+      "sky": {
+        "light": "#9CDDFE",
+        "base": "#57B8FF",
+        "deep": "#2D84D6"
+      },
+      "taro": {
+        "light": "#D4BCFF",
+        "base": "#A37AFF",
+        "deep": "#734BD1"
+      }
+    }
+  },
+  "surfaces": {
+    "light": "#FFFFFF",
+    "dark": "#1A1523"
+  },
+  "name": "ib-sugar-pixel-icons",
+  "display_name": "Sugar Pixel Icons",
+  "total_icons": 100,
+  "categories": [
+    "Food & Sweet Bakery",
+    "Cute Animals",
+    "Plants & Pocket Nature",
+    "Toys & Playful Collectibles",
+    "Cozy Desk, Travel & Keepsakes"
+  ]
+}
