@@ -1,0 +1,105 @@
+{
+  "name": "ib-sugar-pixel-icons",
+  "version": "1.2.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1081,
+      "sha256": "1db59814c4471aa21bdc6c6fc0a5c16746a344b6a1015e731ac9ff8a0cc3892b"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1030,
+      "sha256": "af7c6a1588e232385c2aef55a7d069be2f7f31b245d562d3d0c0a8f1dd483f84"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 10090,
+      "sha256": "77432a433ab63d878199027f75dd65763859c604b2ffe9938bad58ae01db3bba"
+    },
+    {
+      "id": "resource:examples/cozy-lantern.svg",
+      "path": "examples/cozy-lantern.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2569,
+      "sha256": "28f2947f3d1f13aa6c6587ee0e2a229bb425387c0184338590204acd6f4f821a"
+    },
+    {
+      "id": "resource:examples/honey-pancake.svg",
+      "path": "examples/honey-pancake.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2209,
+      "sha256": "5ab6fda1b8004a67473e0406cb97c64b1aea24492edf6ab3d1da5ec0f12215cf"
+    },
+    {
+      "id": "resource:examples/instant-camera.svg",
+      "path": "examples/instant-camera.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 3056,
+      "sha256": "53ad75cfa4b1cbe608fa4a8fc26d774b435fbae0387f43d47180a5c97a907ff7"
+    },
+    {
+      "id": "resource:examples/magic-potion.svg",
+      "path": "examples/magic-potion.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2370,
+      "sha256": "a598fde59c08b8689c3e53cef7bc9be466b99e46c4a87eba8f02116709b26ea7"
+    },
+    {
+      "id": "resource:examples/matcha-teapot.svg",
+      "path": "examples/matcha-teapot.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2362,
+      "sha256": "fe53d318b135e44b8089d137d9006f10d9dde39ea0ebb5af9c05f02275e335a9"
+    },
+    {
+      "id": "resource:examples/pixel-handheld.svg",
+      "path": "examples/pixel-handheld.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2863,
+      "sha256": "e641661396067cb6a90b36b36725b263844d0a6d79dfdc591a3f1537e35b8f92"
+    },
+    {
+      "id": "resource:examples/plush-backpack.svg",
+      "path": "examples/plush-backpack.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 3232,
+      "sha256": "9266dfd130328c8c07968bb8eafa7ea83fdf5c2d13b7c731b031b73c21b3f676"
+    },
+    {
+      "id": "resource:examples/retro-radio.svg",
+      "path": "examples/retro-radio.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 3079,
+      "sha256": "05bbb5de2a7abd68263bd30e628e54922c1f5727b13cc591d64cbf80521770e0"
+    },
+    {
+      "id": "resource:presets/keyline-grid-28.svg",
+      "path": "presets/keyline-grid-28.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 575,
+      "sha256": "4e67a77e1f4d82e7a7c7923e7d8e4912ac18d863e1233a19f552d23569071ce5"
+    },
+    {
+      "id": "resource:scripts/icon_audit.py",
+      "path": "scripts/icon_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 32526,
+      "sha256": "8fc4115cfaf54834f1b3fdfa5b752ebd14ed0633a0ddcfd0ebe943e6bf0b2d73"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 1503,
+      "sha256": "9ffef2ca2205ea6fc86b158afd5a6e523760725e4419279a100d597e1e8b2365"
+    }
+  ]
+}
